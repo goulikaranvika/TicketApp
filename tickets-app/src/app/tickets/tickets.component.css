@@ -1,0 +1,82 @@
+/* Page Title */
+h2 {
+  text-align: center;
+  color: #1e3a8a; /* Deep blue */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Table Container */
+table {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Table Header */
+thead {
+  background-color: #1e40af; /* Strong blue */
+  color: white;
+}
+
+th {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Table Body */
+td {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Zebra Rows */
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+  background-color: #e0f2fe; /* Light blue hover */
+  transition: background-color 0.2s ease;
+}
+
+/* Status Styling */
+td:last-child {
+  font-weight: 600;
+}
+
+/* Responsive (small screens) */
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+}
+
+.open {
+  color: #2563eb; 
+}
+
+.in-progress
+ {
+  color: #eab308; 
+}
+
+.closed {
+  color: #16a34a; 
+}

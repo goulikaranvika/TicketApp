@@ -1,0 +1,43 @@
+<h2>Ticket List</h2>
+
+<div *ngIf="isLoading">
+  Loading tickets...
+</div>
+
+<div *ngIf="errorMessage">
+  {{ errorMessage }}
+</div>
+
+<table *ngIf="!isLoading && !errorMessage && tickets.length > 0" border="1" cellspacing="0" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Short Description</th>
+      <th>Description</th>
+      <th>Created Date</th>
+      <th>Severity</th>
+      <th>Target Date</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ticket of tickets">
+      <td>{{ ticket.id }}</td>
+      <td>{{ ticket.shortDescription }}</td>
+      <td>{{ ticket.description }}</td>
+      <!-- mediumDate format -->
+      <td>{{ ticket.createdDate | date:'mediumDate' }}</td>
+      <td>{{ ticket.severity }}</td>
+      <td>{{ ticket.targetDate | date:'mediumDate' }}</td>
+      <td [ngClass]="ticket.status.toLowerCase()">
+  {{ ticket.status | statusFormat }}
+</td>
+
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="!isLoading && !errorMessage && tickets.length === 0">
+  No tickets found.
+</div>
+
